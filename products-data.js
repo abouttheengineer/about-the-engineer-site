@@ -33,6 +33,7 @@ window.PRODUCTS = [
     category: 'education',
     image: 'product-chibimon-strike.jpg',
     imageRatio: '1376 / 768',
+    url: 'https://abouttheengineer.github.io/chibimon-strike-web/',
   },
   {
     slug: 'miomio',
