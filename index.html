@@ -44,7 +44,8 @@
     }
 
     .abte-gutter { padding-left: var(--page-gutter) !important; padding-right: var(--page-gutter) !important; }
-    .rgrid { grid-template-columns: 1fr !important; }
+    .rgrid { grid-template-columns: minmax(0, 1fr) !important; gap: 32px !important; }
+    .rgrid > * { min-width: 0; }
     .ph-title-big { white-space: normal !important; }
   }
 </style>
@@ -59,14 +60,14 @@
 <script src="image-slot.js?v=20261107"></script>
 <script src="../_ds_bundle.js"></script>
 
-<script type="text/babel" src="shared.jsx?v=20261107"></script>
-<script src="products-data.js?v=20261107"></script>
+<script type="text/babel" src="shared.jsx?v=20261205"></script>
+<script src="products-data.js?v=20261205e"></script>
 <script src="news-data.js?v=20261107"></script>
 <script src="artists-data.js?v=20261107"></script>
 <script type="text/babel" src="Chrome.jsx?v=20261108d"></script>
 <script type="text/babel" src="HomePage.jsx?v=20261107"></script>
 <script type="text/babel" src="DemoFrame.jsx?v=20261107d"></script>
-<script type="text/babel" src="ConsultingPage.jsx?v=20261107q"></script>
+<script type="text/babel" src="ConsultingPage.jsx?v=20261120"></script>
 <script type="text/babel" src="CostCalculator.jsx?v=20261107c"></script>
 <script type="text/babel" src="ReportCalculator.jsx?v=20261107c"></script>
 <script type="text/babel" src="DemosPage.jsx?v=20261107m"></script>
@@ -83,8 +84,8 @@
 <script type="text/babel" src="NewsPage.jsx?v=20261107"></script>
 <script type="text/babel" src="TechAssistantPage.jsx?v=20261108j"></script>
 <script type="text/babel" src="TechAssistantTermsPage.jsx?v=20261108g"></script>
-<script type="text/babel" src="BusinessPage.jsx?v=20261108e"></script>
-<script type="text/babel" src="ProductPage.jsx?v=20261107"></script>
+<script type="text/babel" src="BusinessPage.jsx?v=20261205"></script>
+<script type="text/babel" src="ProductPage.jsx?v=20261205c"></script>
 <script type="text/babel" src="ContactPage.jsx?v=20261108f"></script>
 <script type="text/babel" src="PrivacyPolicyPage.jsx?v=20261107"></script>
 

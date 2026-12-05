@@ -91,7 +91,7 @@ function ConsultingPage({ go }) {
                     s.imageFit === 'contain' ? (
                       <img src={s.image} alt={s.imageAlt} style={{ display: 'block', width: '100%', height: '100%', objectFit: 'contain', mixBlendMode: 'multiply' }} />
                     ) : (
-                      <img src={s.image} alt={s.imageAlt} style={{ display: 'block', height: 236, width: 'auto', marginBottom: -26 }} />
+                      <img src={s.image} alt={s.imageAlt} style={{ display: 'block', height: 236, width: 'auto', maxWidth: '100%', objectFit: 'contain', objectPosition: 'center bottom', marginBottom: -26 }} />
                     )
                   ) : (
                     <svg width="92" height="92" viewBox="0 0 24 24" fill="none" stroke="#1E3A5F" strokeOpacity="0.55" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{icons[s.icon]}</svg>

@@ -25,6 +25,16 @@ window.PRODUCTS = [
   //   category: 'entertainment',
   // },
   {
+    slug: 'chibimon-strike',
+    name: 'ちびモン ストライク\u200Bイングリッシュ',
+    jp: '', // empty: the title itself is the Overview heading
+    desc: '「クイズRPG × オンライン英会話」で英語を学ぶゲームです。相棒のちびドラゴン「ピコ」と世界を旅し、正しい英語のブロックを敵のちびモンにぶつけてバトル。講師とのオンライン英会話では、覚えた英語を実際に話せて、冒険に使うポイントもたまります。小学生から大人まで楽しめるiOSアプリとして、現在開発中です。',
+    tags: ['開発中', '英語学習', 'クイズRPG', 'オンライン英会話'],
+    category: 'education',
+    image: 'product-chibimon-strike.jpg',
+    imageRatio: '1376 / 768',
+  },
+  {
     slug: 'miomio',
     name: 'miomio',
     jp: 'パーソナルヘルスケアアプリ',

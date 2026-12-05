@@ -104,7 +104,7 @@ function RuledRow({ number, title, sub, meta, onClick, dark = false }) {
 }
 
 /* Alternating company-intro split: text one side, fillable image the other */
-function SplitSection({ kicker, title, body, slotId, placeholder, src, reverse = false, action, kickerCase, titleSize, kickerStyle, id, fit, mediaBg }) {
+function SplitSection({ kicker, title, body, slotId, placeholder, src, reverse = false, action, kickerCase, titleSize, kickerStyle, id, fit, mediaBg, mediaRatio }) {
   const text = (
     <div>
       <Eyebrow style={{ display: 'block', marginBottom: 16, ...(kickerCase ? { textTransform: kickerCase } : {}), ...kickerStyle }}>{kicker}</Eyebrow>
@@ -126,12 +126,12 @@ function SplitSection({ kicker, title, body, slotId, placeholder, src, reverse =
       shape="rect"
       fit={fit}
       placeholder={placeholder}
-      style={{ width: '100%', height: 'auto', aspectRatio: '4 / 3', display: 'block', background: mediaBg || 'var(--neutral-100)', border: mediaBg ? 'none' : '1px solid var(--neutral-200)' }}
+      style={{ width: '100%', minWidth: 0, height: 'auto', aspectRatio: mediaRatio || '4 / 3', display: 'block', background: mediaBg || 'var(--neutral-100)', border: mediaBg ? 'none' : '1px solid var(--neutral-200)' }}
     ></image-slot>
   );
   return (
     <Container id={id} style={{ paddingTop: 56, paddingBottom: 56 }}>
-      <div className="rgrid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 64, alignItems: 'center' }}>
+      <div className="rgrid" style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) minmax(0,1fr)', gap: 64, alignItems: 'center' }}>
         {reverse ? <>{media}{text}</> : <>{text}{media}</>}
       </div>
     </Container>

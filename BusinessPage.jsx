@@ -37,7 +37,7 @@ function BusinessPage({ go }) {
                     ) : (
                       <div style={isAscii(p.name)
                         ? { fontFamily: 'var(--font-product)', fontWeight: 700, textTransform: 'uppercase', fontSize: 'clamp(34px,4vw,52px)', letterSpacing: '0.02em', lineHeight: 0.95, color: 'var(--zinc-950)' }
-                        : { fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'clamp(26px,3vw,38px)', letterSpacing: '0.01em', lineHeight: 1.15, color: 'var(--zinc-950)' }}>{p.name}</div>
+                        : { fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'clamp(22px,2.4vw,32px)', letterSpacing: '0.01em', lineHeight: 1.25, wordBreak: 'keep-all', overflowWrap: 'anywhere', color: 'var(--zinc-950)' }}>{p.name}</div>
                     )}
                     <div style={{ marginTop: 8, fontFamily: 'var(--font-ui)', fontSize: 12, fontWeight: 600, letterSpacing: 'var(--tracking-wide)', textTransform: 'uppercase', color: 'var(--neutral-600)' }}>{p.jp}</div>
                   </div>

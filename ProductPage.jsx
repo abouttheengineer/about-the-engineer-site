@@ -20,24 +20,25 @@ function ProductDetailPage({ slug, go }) {
       </Container>
 
       <Container style={{ paddingTop: 24, paddingBottom: 60 }}>
-        <Eyebrow style={{ display: 'block', marginBottom: 20 }}>Products — {product.jp}</Eyebrow>
+        <Eyebrow style={{ display: 'block', marginBottom: 20 }}>Products{product.jp && ' — ' + product.jp}</Eyebrow>
         {product.logo ? (
           <img src={product.logo} alt={product.name} style={{ display: 'block', height: 'clamp(48px, 8vw, 104px)', width: 'auto', maxWidth: '100%' }} />
         ) : (
           <div style={isAscii(product.name)
             ? { fontFamily: 'var(--font-product)', fontWeight: 700, textTransform: 'uppercase', fontSize: 'clamp(48px, 8vw, 104px)', letterSpacing: '0.02em', lineHeight: 0.92, color: 'var(--zinc-950)' }
-            : { fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'clamp(36px, 6vw, 72px)', letterSpacing: '0.01em', lineHeight: 1.1, color: 'var(--zinc-950)' }}>{product.name}</div>
+            : { fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'clamp(36px, 6vw, 72px)', letterSpacing: '0.01em', lineHeight: 1.2, wordBreak: 'keep-all', overflowWrap: 'anywhere', color: 'var(--zinc-950)' }}>{product.name}</div>
         )}
       </Container>
 
       <SplitSection
         kicker="Overview"
         kickerCase="none"
-        title={product.jp}
+        title={product.jp || <span style={{ display: 'block', wordBreak: 'keep-all', overflowWrap: 'anywhere' }}>{product.name}</span>}
         body={product.desc}
         slotId={'product-' + product.slug}
         src={product.image}
         fit={product.imageFit || (product.slug === 'actimo' ? 'contain' : undefined)}
+        mediaRatio={product.imageRatio}
         placeholder={'画像をドロップ（' + product.name + '）'}
         action={(
           <div>
