@@ -34,7 +34,7 @@ window.PRODUCTS = [
     image: 'product-chibimon-strike.jpg',
     imageRatio: '1376 / 768',
     listImage: 'product-chibimon-strike.jpg', // shown instead of the name on the Products index
-    url: 'https://abouttheengineer.github.io/chibimon-strike-web/',
+    url: 'https://chibimon.jp/',
   },
   {
     slug: 'miomio',
