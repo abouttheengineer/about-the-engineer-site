@@ -32,7 +32,9 @@ function BusinessPage({ go }) {
                   className="rgrid"
                   style={{ display: 'grid', gridTemplateColumns: '0.32fr 1fr auto', gap: 40, alignItems: 'start', padding: '40px 0', borderTop: i === 0 ? 'none' : '1px solid var(--neutral-200)', cursor: 'pointer' }}>
                   <div>
-                    {p.logo ? (
+                    {p.listImage ? (
+                      <img src={p.listImage} alt={p.name} style={{ display: 'block', width: '100%', height: 'auto' }} />
+                    ) : p.logo ? (
                       <img src={p.logo} alt={p.name} style={{ display: 'block', height: 'clamp(52px, 6vw, 80px)', width: 'auto', maxWidth: '100%' }} />
                     ) : (
                       <div style={isAscii(p.name)
