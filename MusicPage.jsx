@@ -73,36 +73,6 @@ function MusicPage({ go }) {
         ))}
       </Container>
 
-      {/* Artists */}
-      <Container style={{ paddingTop: 80, paddingBottom: 0 }}>
-        <SectionHead kicker="Artists" title="所属アーティスト" />
-      </Container>
-      <div style={{ background: 'var(--zinc-950)' }}>
-        <Container style={{ paddingTop: 96, paddingBottom: 96 }}>
-          <Eyebrow dark style={{ display: 'block', marginBottom: 48 }}>Artists</Eyebrow>
-          <div style={{ display: 'flex', gap: 48, alignItems: 'flex-start' }}>
-            <img
-              src="assets/artist/01.png"
-              alt="YOZORA"
-              onClick={() => go('artist-yozora')}
-              style={{ width: 280, height: 280, objectFit: 'cover', display: 'block', flexShrink: 0, cursor: 'pointer' }}
-            />
-            <div style={{ paddingTop: 8 }}>
-              <div style={{
-                fontFamily: 'var(--font-display)', fontWeight: 700, textTransform: 'uppercase',
-                letterSpacing: 'var(--tracking-tight)', fontSize: 'clamp(48px, 6vw, 80px)',
-                lineHeight: 0.92, color: 'var(--white)', marginBottom: 20,
-              }}>YOZORA</div>
-              <div style={{
-                fontFamily: 'var(--font-ui)', fontSize: 12, fontWeight: 600,
-                letterSpacing: 'var(--tracking-wide)', textTransform: 'uppercase',
-                color: 'var(--zinc-500)', marginBottom: 16,
-              }}>Dance &amp; Vocal</div>
-            </div>
-          </div>
-        </Container>
-      </div>
-
       {/* CTA */}
       <Container style={{ paddingTop: 96, paddingBottom: 96, textAlign: 'center' }}>
         <SectionHead kicker="Contact" title="お問い合わせ" />
