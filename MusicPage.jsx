@@ -37,6 +37,11 @@ function MusicPage({ go }) {
       </Container>
       <PageHero
         lead="楽曲制作から配信、アーティストマネジメント、ライブ・イベントまで。音楽に関わるすべてを自社で一貫して手がけます。" />
+      <Container style={{ paddingBottom: 72, textAlign: 'center' }}>
+        <a href="https://gms-management.com/" target="_blank" rel="noopener" style={{ ...btnSolid, textDecoration: 'none' }}>
+          GMS公式サイトへ&nbsp;→
+        </a>
+      </Container>
 
       {/* Services */}
       <Container style={{ paddingBottom: 96 }}>
