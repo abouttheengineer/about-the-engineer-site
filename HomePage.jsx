@@ -9,7 +9,7 @@ function HomePage({ go }) {
       <div className="font-classic">
         <PageHero
           big
-          title="すべての人にテクノロジー" />
+          title={<><span style={{ display: 'inline-block' }}>こころでつながる</span><span style={{ display: 'inline-block' }}>テクノロジー</span></>} />
       </div>
 
       <Container style={{ paddingBottom: 72, textAlign: 'center' }}>
@@ -144,7 +144,7 @@ function HomePage({ go }) {
               margin: '28px 0 0', fontFamily: 'var(--font-body)', fontSize: 16,
               lineHeight: 1.9, color: 'var(--text-on-light-muted)',
             }}>
-              世界中の人にとって、よりよいサービスをともにつくっていきたいと考えています。すべての人にテクノロジーを。
+              世界中の人にとって、よりよいサービスをともにつくっていきたいと考えています。こころでつながるテクノロジー。
             </p>
           </div>
         </div>

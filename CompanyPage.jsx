@@ -66,7 +66,7 @@ function CompanyPage({ go }) {
                 ともにつくる仲間を探しています。<br />
                 <br />
                 開発、ビジネスサポート、投資。役割は違っても、<br />
-                「すべての人にテクノロジーを」という想いは同じです。<br />
+                「こころでつながるテクノロジー」という想いは同じです。<br />
                 <br />
                 あなたの力を、私たちと一緒に活かしてください。
               </p>
@@ -83,7 +83,7 @@ function CompanyPage({ go }) {
           <p style={{ margin: '0 0 48px', maxWidth: 680, fontFamily: 'var(--font-body)', fontSize: 16, lineHeight: 2, color: 'var(--text-on-light-muted)' }}>
             About the Engineerは、東京・渋谷のテクノロジーカンパニーです。
             エンジニアリングを軸に、自社サービスの開発から、事業の支援、スポーツや音楽の応援まで、
-            「すべての人にテクノロジーを」届ける活動をしています。
+            「こころでつながるテクノロジー」を届ける活動をしています。
           </p>
           <div className="rgrid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 24 }}>
             {story.map(it => (
