@@ -1,6 +1,6 @@
 /**
  * ServicesPage — "Business" hub. A single index linking out to the three
- * business lines (Product Studio / Consulting / Support), each of which
+ * business lines (Product Studio / Consulting / Global Music Studio), each of which
  * keeps its own dedicated page and deep link.
  */
 function ServicesPage({ go }) {
@@ -16,9 +16,9 @@ function ServicesPage({ go }) {
       dest: 'consulting',
     },
     {
-      name: 'Support', jp: '外国人サポート',
-      desc: '外国人が日本で生活する上での「不便」を、多言語でサポートします。',
-      dest: 'support',
+      name: 'Global Music Studio', jp: '音楽プロダクション',
+      desc: '楽曲制作から配信、アーティストマネジメントまでを手がけます。',
+      dest: 'music',
     },
   ];
 
