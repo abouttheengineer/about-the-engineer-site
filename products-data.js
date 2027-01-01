@@ -51,8 +51,7 @@ window.PRODUCTS = [
 ];
 
 window.PRODUCT_CATEGORIES = [
-  { key: 'sports', label: 'Sports', jp: 'スポーツ領域' },
-  { key: 'entertainment', label: 'Entertainment', jp: 'エンタメ領域' },
-  { key: 'education', label: 'Education', jp: '教育領域' },
+  { key: 'education', label: 'Entertainment / Education', jp: 'エンタメ・教育領域' },
   { key: 'healthcare', label: 'Healthcare', jp: 'ヘルスケア領域' },
+  { key: 'sports', label: 'Sports', jp: 'スポーツ領域' },
 ];
