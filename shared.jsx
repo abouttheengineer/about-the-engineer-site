@@ -42,14 +42,14 @@ function Display({ children, size = 'clamp(48px, 8vw, 128px)', dark = false, sty
 /* Centered page masthead: kicker + big JP-gothic title + lead */
 function PageHero({ kicker, title, lead, big = false }) {
   return (
-    <Container style={{ paddingTop: big ? 220 : 150, paddingBottom: big ? 100 : 60, textAlign: 'center' }}>
+    <Container style={{ paddingTop: big ? 270 : 150, paddingBottom: big ? 0 : 60, textAlign: 'center' }}>
       {kicker && <Eyebrow style={{ display: 'block', marginBottom: 24, fontSize: 27 }}>{kicker}</Eyebrow>}
       {title && <h1 className={big ? 'ph-title-big' : ''} style={{
         margin: 0, fontFamily: 'var(--font-body)', fontWeight: 700,
         fontSize: big ? 'clamp(32px, 5vw, 76px)' : 'clamp(38px, 6vw, 76px)',
         lineHeight: big ? 1.04 : 1.14, letterSpacing: '-0.01em', color: 'var(--zinc-950)',
         whiteSpace: big ? 'nowrap' : 'normal',
-        marginBottom: big ? 'clamp(48px, 9vw, 132px)' : 0,
+        marginBottom: big ? 'clamp(48px, 5vw, 64px)' : 0,
       }}>{title}</h1>}
       {lead && (
         <p style={{

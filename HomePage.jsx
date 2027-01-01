@@ -12,7 +12,7 @@ function HomePage({ go }) {
           title={<><span style={{ display: 'inline-block' }}>こころでつながる</span><span style={{ display: 'inline-block' }}>テクノロジー</span></>} />
       </div>
 
-      <Container style={{ paddingBottom: 72, textAlign: 'center' }}>
+      <Container style={{ paddingBottom: 'clamp(120px, 14vw, 180px)', textAlign: 'center' }}>
         <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
           <button onClick={() => go('business')} style={btnSolid}>プロダクトを見る&nbsp;→</button>
           <button onClick={() => go('contact')} style={btnOutline}>お問い合わせ</button>
@@ -20,7 +20,8 @@ function HomePage({ go }) {
       </Container>
 
       {/* What we do — three pillars */}
-      <Container style={{ paddingTop: 8, paddingBottom: 80 }}>
+      <div style={{ background: 'var(--neutral-100)', marginBottom: 32 }}>
+      <Container style={{ paddingTop: 64, paddingBottom: 112 }}>
         <SectionHead kicker="What we do" title="事業内容" />
         <div className="rgrid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 40, maxWidth: 920, margin: '0 auto' }}>
           {[
@@ -44,6 +45,7 @@ function HomePage({ go }) {
           ))}
         </div>
       </Container>
+      </div>
 
       {/* Product Studio — featured introduction */}
       <SplitSection

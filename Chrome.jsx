@@ -33,9 +33,9 @@ function SiteHeader({ page, section, go }) {
             return (
               <button key={n.id} onClick={() => goAndClose(n.id)} style={{
                 background: 'none', border: 'none', padding: '4px 0', cursor: 'pointer',
-                fontFamily: 'var(--font-ui)', textTransform: 'uppercase', fontSize: 12,
+                fontFamily: 'var(--font-ui)', textTransform: 'uppercase', fontSize: 13,
                 fontWeight: 600, letterSpacing: 'var(--tracking-wide)',
-                color: on ? 'var(--white)' : 'var(--zinc-500)',
+                color: on ? 'var(--white)' : 'var(--zinc-300)',
                 borderBottom: `2px solid ${on ? 'var(--white)' : 'transparent'}`,
                 transition: 'var(--transition-colors)',
               }}>{n.label}</button>
